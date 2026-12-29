@@ -13,6 +13,7 @@ name: "CodeQL Advanced"
 
 on:
   push:
+    branches: [ "copilot/integration" ]
   pull_request:
   schedule:
     - cron: '44 22 * * 5'
